@@ -81,7 +81,7 @@ synchronous-callback resolution).
 python3 demo.py                       # runs all 3 scenarios (default)
 python3 demo.py --requirement "..."   # run a single custom requirement
 python3 demo.py --manual-approval     # prompt interactively at the approval gate
-                                       # instead of auto-approving
+                                       # instead of auto-approving nor manual 
 ```
 
 ## Example Scenarios
